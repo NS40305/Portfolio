@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="CHUN-TING, LIU — Designer, Animator, and Creative Thinker. View my portfolio of interactive design and animation work.">
+    <title>CHUN-TING, LIU — Portfolio</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#hero" class="nav__logo">C, L<span class="accent">.</span></a>
+            <button class="nav__hamburger" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav__links" id="navLinks">
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#work" class="nav__link">Work</a></li>
+                <li><a href="#skills" class="nav__link">Skills</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="hero">
+            <div class="hero__bg-shapes">
+                <div class="hero__shape hero__shape--1"></div>
+                <div class="hero__shape hero__shape--2"></div>
+                <div class="hero__shape hero__shape--3"></div>
+            </div>
+            <div class="hero__content">
+                <p class="hero__greeting">Hi, I'm</p>
+                <h1 class="hero__name">CHUN-TING, LIU</h1>
+                <p class="hero__tagline" id="tagline"></p>
+                <a href="#work" class="btn btn--primary hero__cta">View My Work</a>
+            </div>
+            <div class="hero__scroll-indicator">
+                <span>Scroll</span>
+                <div class="hero__scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section__title animate-on-scroll">About Me</h2>
+                <div class="about__grid animate-on-scroll">
+                    <div class="about__image-wrapper">
+                        <img src="https://placehold.co/400x400/1e293b/6366f1?text=C,+L"
+                            alt="CHUN-TING, LIU profile photo" class="about__image" loading="lazy">
+                    </div>
+                    <div class="about__text">
+                        <p>I'm a multidisciplinary designer who loves bringing ideas to life through motion,
+                            interaction, and visual storytelling. Currently finishing my diploma in Interactive Design
+                            and Animation.</p>
+                        <p>My creative toolkit spans from 2D &amp; 3D design to motion graphics and interactive
+                            prototyping. I believe the best digital experiences are the ones that feel alive —
+                            responsive, intuitive, and delightful.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WORK ===== -->
+        <section class="work section" id="work">
+            <div class="container">
+                <h2 class="section__title animate-on-scroll">Selected Work</h2>
+                <div class="work__grid">
+
+                    <a href="https://github.com/NS40305/TrueCost" target="_blank" rel="noopener noreferrer"
+                        class="card animate-on-scroll">
+                        <div class="card__image-wrapper">
+                            <img src="https://placehold.co/600x400/1e293b/6366f1?text=TrueCost" alt="TrueCost — PWA"
+                                class="card__image" loading="lazy">
+                            <div class="card__overlay">
+                                <p class="card__description">A Progressive Web App that converts purchase prices into
+                                    time costs based on your income — built with TypeScript, Next.js, and modern web
+                                    APIs.</p>
+                            </div>
+                        </div>
+                        <h3 class="card__title">TrueCost — Price-to-Time PWA</h3>
+                    </a>
+
+                    <a href="https://github.com/NS40305/INM420/tree/main/INM420SCC%20-%20Rest%20API" target="_blank"
+                        rel="noopener noreferrer" class="card animate-on-scroll">
+                        <div class="card__image-wrapper">
+                            <img src="https://placehold.co/600x400/1e293b/818cf8?text=Weather+API"
+                                alt="Weather REST API App" class="card__image" loading="lazy">
+                            <div class="card__overlay">
+                                <p class="card__description">A dynamic weather application powered by REST API data with
+                                    responsive backgrounds that change based on weather conditions.</p>
+                            </div>
+                        </div>
+                        <h3 class="card__title">Weather App — REST API</h3>
+                    </a>
+
+                    <a href="https://github.com/NS40305/INM420/tree/main/INM420SCC%20-%20JS%20Libraries" target="_blank"
+                        rel="noopener noreferrer" class="card animate-on-scroll">
+                        <div class="card__image-wrapper">
+                            <img src="https://placehold.co/600x400/1e293b/a5b4fc?text=JS+Libraries"
+                                alt="JS Libraries Project" class="card__image" loading="lazy">
+                            <div class="card__overlay">
+                                <p class="card__description">A mobile-first responsive website integrating multiple
+                                    third-party JavaScript libraries for enhanced interactivity and user experience.</p>
+                            </div>
+                        </div>
+                        <h3 class="card__title">Travel Site — JS Libraries</h3>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS ===== -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <h2 class="section__title animate-on-scroll">Skills &amp; Tools</h2>
+                <div class="skills__grid animate-on-scroll">
+                    <span class="skill-badge">Figma</span>
+                    <span class="skill-badge">After Effects</span>
+                    <span class="skill-badge">Photoshop</span>
+                    <span class="skill-badge">Illustrator</span>
+                    <span class="skill-badge">Blender</span>
+                    <span class="skill-badge">HTML / CSS</span>
+                    <span class="skill-badge">Premiere Pro</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section__title animate-on-scroll">Let's Connect</h2>
+                <p class="contact__text animate-on-scroll">I'm open to freelance work, collaborations, and new
+                    opportunities. Let's create something amazing together.</p>
+                <div class="contact__links animate-on-scroll">
+                    <a href="#" class="contact__link" aria-label="Behance">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 7h-7" />
+                            <path d="M19.5 4.5v5" />
+                            <circle cx="15.5" cy="15.5" r="5.5" />
+                            <path d="M2 4h5.5a3.5 3.5 0 0 1 0 7H2z" />
+                            <path d="M2 11h6.5a3.5 3.5 0 0 1 0 7H2z" />
+                        </svg>
+                        <span>Behance</span>
+                    </a>
+                    <a href="#" class="contact__link" aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="#" class="contact__link" aria-label="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="mailto:alex@example.com" class="contact__link" aria-label="Email">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 CHUN-TING, LIU. Built with AI.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
